@@ -50,6 +50,7 @@ extensions = [
     "sphinx.ext.linkcode",
     "sphinx_copybutton",
     "cyclopts.sphinx_ext",
+    "sphinx_llm.txt",
 ]
 
 # Add any paths that contain templates here, relative to this directory.
@@ -198,7 +199,8 @@ html_css_files = [
     "custom.css",
 ]
 
-
+# sphinx_llm.txt settings
+llms_txt_full_build = True
 # --- Other Custom Stuff
 
 
